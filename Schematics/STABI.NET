@@ -1,0 +1,275 @@
+(netlist "C:\P1_2025_432D_IONITA-MITRAN_IOANA_SERS_N15_ORCAD\SCHEMATICS\STABI.DSN"
+  (compinst "D1"
+    (patternName "DIOM2012X160M")
+    (compvalue "1N4148"))
+  (compinst "D2"
+    (patternName "DIOM2012X160M")
+    (compvalue "1N4148"))
+  (compinst "D4"
+    (patternName "DIOM2012X160M")
+    (compvalue "5V,LED,LED"))
+  (compinst "D5"
+    (patternName "DIOM2012X160M")
+    (compvalue "5V,LED,LED"))
+  (compinst "Dz"
+    (patternName "TO236AA")
+    (compvalue "BZX84-C6V2"))
+  (compinst "J1"
+    (patternName "RES2012X50N_0805")
+    (compvalue "CON2"))
+  (compinst "J2"
+    (patternName "RES2012X50N_0805")
+    (compvalue "CON2"))
+  (compinst "Q1"
+    (patternName "TO236AA")
+    (compvalue "QBC856B"))
+  (compinst "Q2"
+    (patternName "TO236AA")
+    (compvalue "QBC856B"))
+  (compinst "Q3"
+    (patternName "TO236AA")
+    (compvalue "QBC846B"))
+  (compinst "Q4"
+    (patternName "TO236AA")
+    (compvalue "QBC846B"))
+  (compinst "Q5"
+    (patternName "TO236AA")
+    (compvalue "QBC846B"))
+  (compinst "Q6"
+    (patternName "TO236AA")
+    (compvalue "QBC846B"))
+  (compinst "Q7"
+    (patternName "TO236AA")
+    (compvalue "QBC846B"))
+  (compinst "Q8"
+    (patternName "TO236AA")
+    (compvalue "QBC846B"))
+  (compinst "R1"
+    (patternName "RES2012X50N_0805")
+    (compvalue "0"))
+  (compinst "R10"
+    (patternName "RES2012X50N_0805")
+    (compvalue "1.5k"))
+  (compinst "R11"
+    (patternName "RES2012X50N_0805")
+    (compvalue "2k"))
+  (compinst "R12"
+    (patternName "RES2012X50N_0805")
+    (compvalue "330"))
+  (compinst "R13"
+    (patternName "RES2012X50N_0805")
+    (compvalue "1.5k"))
+  (compinst "R14"
+    (patternName "RES2012X50N_0805")
+    (compvalue "10k"))
+  (compinst "R15"
+    (patternName "RES2012X50N_0805")
+    (compvalue "150"))
+  (compinst "R16"
+    (patternName "RES2012X50N_0805")
+    (compvalue "150"))
+  (compinst "R17"
+    (patternName "RES2012X50N_0805")
+    (compvalue "10k"))
+  (compinst "R18"
+    (patternName "RES2012X50N_0805")
+    (compvalue "820"))
+  (compinst "R19"
+    (patternName "RES2012X50N_0805")
+    (compvalue "150"))
+  (compinst "R2"
+    (patternName "RES2012X50N_0805")
+    (compvalue "0"))
+  (compinst "R20"
+    (patternName "RES2012X50N_0805")
+    (compvalue "1"))
+  (compinst "R21"
+    (patternName "RES2012X50N_0805")
+    (compvalue "1"))
+  (compinst "R22"
+    (patternName "RES2012X50N_0805")
+    (compvalue "1"))
+  (compinst "R23"
+    (patternName "RES2012X50N_0805")
+    (compvalue "0.47"))
+  (compinst "R24"
+    (patternName "RES2012X50N_0805")
+    (compvalue "0.47"))
+  (compinst "R25"
+    (patternName "RES2012X50N_0805")
+    (compvalue "0.47"))
+  (compinst "R26"
+    (patternName "RES2012X50N_0805")
+    (compvalue "1k"))
+  (compinst "R27"
+    (patternName "RES2012X50N_0805")
+    (compvalue "1k"))
+  (compinst "R28"
+    (patternName "RES2012X50N_0805")
+    (compvalue "1.5k"))
+  (compinst "R29"
+    (patternName "RES2012X50N_0805")
+    (compvalue "220"))
+  (compinst "R3"
+    (patternName "RES2012X50N_0805")
+    (compvalue "0"))
+  (compinst "R30"
+    (patternName "RES2012X50N_0805")
+    (compvalue "330"))
+  (compinst "R31"
+    (patternName "RES2012X50N_0805")
+    (compvalue "1"))
+  (compinst "R4"
+    (patternName "RES2012X50N_0805")
+    (compvalue "0"))
+  (compinst "R5"
+    (patternName "RES2012X50N_0805")
+    (compvalue "1"))
+  (compinst "R6"
+    (patternName "TS53YL")
+    (compvalue "5k"))
+  (compinst "R7"
+    (patternName "RES2012X50N_0805")
+    (compvalue "33"))
+  (compinst "R8"
+    (patternName "RES2012X50N_0805")
+    (compvalue "150"))
+  (compinst "R9"
+    (patternName "RES2012X50N_0805")
+    (compvalue "220"))
+  (net "GND"
+    (node "R19" "1")
+    (node "J2" "2")
+    (node "R11" "1")
+    (node "Q5" "2")
+    (node "R5" "1")
+    (node "R28" "1")
+    (node "Dz" "1")
+    (node "J1" "1")
+    (node "R14" "1")
+    (node "R12" "1"))
+  (net "N60185"
+    (node "R24" "2")
+    (node "R23" "1")
+    (node "R25" "2"))
+  (net "N602030"
+    (node "Q6" "2")
+    (node "R20" "2"))
+  (net "N602251"
+    (node "R23" "2")
+    (node "R22" "1"))
+  (net "N60355"
+    (node "Q3" "1")
+    (node "R20" "1")
+    (node "R21" "1")
+    (node "R31" "1")
+    (node "R22" "2"))
+  (net "N60461"
+    (node "Q6" "1")
+    (node "Q7" "1"))
+  (net "N604730"
+    (node "R21" "2")
+    (node "Q7" "2"))
+  (net "N60539"
+    (node "Q2" "2")
+    (node "R16" "1"))
+  (net "N60565"
+    (node "R15" "1")
+    (node "Q1" "2"))
+  (net "N60595"
+    (node "Q8" "2")
+    (node "R31" "2"))
+  (net "N60665"
+    (node "R2" "2")
+    (node "R1" "1"))
+  (net "N60671"
+    (node "Q1" "1")
+    (node "R13" "2")
+    (node "Q2" "1")
+    (node "D2" "C"))
+  (net "N60707"
+    (node "Q3" "3")
+    (node "Q8" "1")
+    (node "Q4" "3")
+    (node "Q5" "3")
+    (node "Q2" "3"))
+  (net "N60755"
+    (node "R9" "1")
+    (node "R8" "2"))
+  (net "N60825"
+    (node "D1" "C")
+    (node "D2" "A"))
+  (net "N60845"
+    (node "R2" "1")
+    (node "R3" "2"))
+  (net "N608591"
+    (node "R29" "2")
+    (node "D4" "1"))
+  (net "N60889"
+    (node "Q4" "2")
+    (node "Q1" "3")
+    (node "R17" "2")
+    (node "Dz" "3"))
+  (net "N60893"
+    (node "R8" "1")
+    (node "R7" "2"))
+  (net "N60985"
+    (node "R26" "2")
+    (node "D5" "1"))
+  (net "N61023"
+    (node "R6" "1")
+    (node "R7" "1"))
+  (net "N61029"
+    (node "R4" "2")
+    (node "R3" "1"))
+  (net "N61075"
+    (node "R6" "2")
+    (node "Q4" "1"))
+  (net "N61153"
+    (node "R29" "1")
+    (node "R30" "2"))
+  (net "N61159"
+    (node "R26" "1")
+    (node "R27" "2"))
+  (net "N61173"
+    (node "R6" "3")
+    (node "R10" "2"))
+  (net "N61199"
+    (node "R4" "1")
+    (node "R5" "2"))
+  (net "N612331"
+    (node "R30" "1")
+    (node "R12" "2"))
+  (net "N61297"
+    (node "Q5" "1")
+    (node "R17" "1")
+    (node "R18" "2"))
+  (net "N61323"
+    (node "R28" "2")
+    (node "R27" "1"))
+  (net "N613371"
+    (node "R13" "1")
+    (node "R14" "2"))
+  (net "N613571"
+    (node "R19" "2")
+    (node "R18" "1"))
+  (net "N61417"
+    (node "R11" "2")
+    (node "R10" "1"))
+  (net "VIN"
+    (node "Q8" "3")
+    (node "Q6" "3")
+    (node "R15" "2")
+    (node "D5" "2")
+    (node "D1" "A")
+    (node "Q7" "3")
+    (node "J1" "2")
+    (node "R16" "2"))
+  (net "VOUT"
+    (node "J2" "1")
+    (node "R9" "2")
+    (node "Q3" "2")
+    (node "R24" "1")
+    (node "R25" "1")
+    (node "D4" "2")
+    (node "R1" "2")))

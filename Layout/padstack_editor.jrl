@@ -1,0 +1,13 @@
+\t (00:00:00) padstack_editor 17.2 S025 Windows SPB 64-bit Edition
+\t (00:00:00)     Journal start - Fri Jan 23 21:29:26 2026
+\t (00:00:00)         Host=IOANA User=ioana Pid=21156 CPUs=16
+\t (00:00:00) CmdLine= padstack_editor -mpssession ioana -file ./#Taaaaae18984.tmp -pname VIA -data C:/Users/ioana/AppData/Local/Temp/#Taaaaag18984.tmp
+\t (00:00:00) 
+\d (00:00:02) QtSignal GuidedTabsParent GuidedTabs currentChanged "Mask Layers"
+\d (00:00:21) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
+\d (00:00:25) QtSignal GuidedTabsParent GuidedTabs currentChanged Drill
+\d (00:00:26) QtSignal GuidedTabsParent GuidedTabs currentChanged "Design Layers"
+\d (00:00:28) QtSignal GuidedDesignLayersTab LayersTable itemSelectionChanged 1 "Thermal Pad"
+\d (00:00:28) QtSignal GuidedDesignLayersTab LayersTable cellClicked 1 "Thermal Pad" 1 3
+\d (00:00:28) QtSignal GuidedDesignLayersTab LayersTable itemSelectionChanged
+\t (00:00:29)     Journal end - Fri Jan 23 21:29:55 2026

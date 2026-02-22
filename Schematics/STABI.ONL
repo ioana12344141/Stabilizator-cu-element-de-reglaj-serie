@@ -1,0 +1,1291 @@
+(PCB STABI
+ (description
+  (timeStamp "2025 11 23 21 35 27")
+  (program "CAPTURE.EXE" (Version "25.1-2025"))
+  (source "Original data from OrCAD/CAPTURE schematic")
+  (title "")
+  (date "Sunday, November 23, 2025")
+  (document "C:\\P1_2025_432D_IONITA-MITRAN_IOANA_SERS_N15_ORCAD\\SCHEMATICS\\STABI.DSN")
+  (revision "")
+  (organization "")
+  (address1 "")
+  (address2 "")
+  (address3 "")
+  (address4 "")
+  (partvaluecombine "{Value}")
+  (pcbfootprintcombine "{PCB Footprint}"))
+ (structure )
+ (placement
+  (component R
+   (place R25
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EB6D)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 153.5uW)
+     (VOLTAGE RVMAX)
+     (Value 0.47)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R26
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EE87)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 59.68mW)
+     (VOLTAGE RVMAX)
+     (Value 1k)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R27
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EF1D)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 59.68mW)
+     (VOLTAGE RVMAX)
+     (Value 1k)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R28
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EFC1)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 89.51mW)
+     (VOLTAGE RVMAX)
+     (Value 1.5k)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R29
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EE73)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 42.78mW)
+     (VOLTAGE RVMAX)
+     (Value 220)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R30
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EF31)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 64.17mW)
+     (VOLTAGE RVMAX)
+     (Value 330)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R1
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EC6F)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 92.13mW)
+     (VOLTAGE RVMAX)
+     (Value 0)
+     (POWER RMAX)
+     ("PSpice Model Type" 0011)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R31
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EC87)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 145.1uW)
+     (VOLTAGE RVMAX)
+     (Value 1)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R2
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000ED2F)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 34.34mW)
+     (VOLTAGE RVMAX)
+     (Value 0)
+     (POWER RMAX)
+     ("PSpice Model Type" 0011)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R3
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EE19)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 62.82mW)
+     (VOLTAGE RVMAX)
+     (Value 0)
+     (POWER RMAX)
+     ("PSpice Model Type" 0011)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R4
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EECB)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 62.82mW)
+     (VOLTAGE RVMAX)
+     (Value 0)
+     (POWER RMAX)
+     ("PSpice Model Type" 0011)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R5
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EF61)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 62.82mW)
+     (VOLTAGE RVMAX)
+     (Value 1)
+     (POWER RMAX)
+     ("PSpice Model Type" 0011)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R7
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EE03)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 99.22uW)
+     (VOLTAGE RVMAX)
+     (Value 33)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R8
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000ED79)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 451.0uW)
+     (VOLTAGE RVMAX)
+     (Value 150)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R9
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000ECEB)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 661.5uW)
+     (VOLTAGE RVMAX)
+     (Value 220)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R10
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EF7F)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 4.447mW)
+     (VOLTAGE RVMAX)
+     (Value 1.5k)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R11
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000F037)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 5.929mW)
+     (VOLTAGE RVMAX)
+     (Value 2k)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R12
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EFDD)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 64.17mW)
+     (VOLTAGE RVMAX)
+     (Value 330)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R13
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EF99)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 9.336mW)
+     (VOLTAGE RVMAX)
+     (Value 1.5k)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R14
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000F00F)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 62.24mW)
+     (VOLTAGE RVMAX)
+     (Value 10k)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R15
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EC21)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 2.761mW)
+     (VOLTAGE RVMAX)
+     (Value 150)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R16
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EBFB)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 2.720mW)
+     (VOLTAGE RVMAX)
+     (Value 150)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R17
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EF03)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 3.209mW)
+     (VOLTAGE RVMAX)
+     (Value 10k)
+     (POWER RMAX)
+     ("PSpice Model Type" 0011)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R18
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EFAD)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 263.0uW)
+     (VOLTAGE RVMAX)
+     (Value 820)
+     (POWER RMAX)
+     ("PSpice Model Type" 0011)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R19
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000F023)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 48.11uW)
+     (VOLTAGE RVMAX)
+     (Value 150)
+     (POWER RMAX)
+     ("PSpice Model Type" 0011)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R20
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EB2B)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 145.1uW)
+     (VOLTAGE RVMAX)
+     (Value 1)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R21
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EC39)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 145.1uW)
+     (VOLTAGE RVMAX)
+     (Value 1)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R22
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EB41)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 1.306mW)
+     (VOLTAGE RVMAX)
+     (Value 1)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R23
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EB57)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 614.0uW)
+     (VOLTAGE RVMAX)
+     (Value 0.47)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")))
+   (place R24
+    (property 
+     (SLOPE RSMAX)
+     (TC2 0)
+     (timestamp 0000EB0B)
+     ("Source Package" R)
+     (DIST FLAT)
+     (MAX_TEMP RTMAX)
+     (TC1 0)
+     ("BiasValue Power" 153.5uW)
+     (VOLTAGE RVMAX)
+     (Value 0.47)
+     (POWER RMAX)
+     ("PCB Footprint" RES2012X50N_0805)
+     (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|"))))
+  (component CON2
+   (place J1
+    (property 
+     (timestamp 0000EDCD)
+     ("Source Package" CON2)
+     (Value CON2)
+     ("PCB Footprint" RES2012X50N_0805)))
+   (place J2
+    (property 
+     (timestamp 0000EE2D)
+     ("Source Package" CON2)
+     (Value CON2)
+     ("PCB Footprint" RES2012X50N_0805))))
+  (component QBC856B_0
+   (place Q1
+    (property 
+     (Implementation QBC856B)
+     (timestamp 0000ED63)
+     ("Source Package" QBC856B_0)
+     ("BiasValue Power" 99.07mW)
+     (Value QBC856B)
+     ("PCB Footprint" TO236AA)
+     (PSpiceTemplate "Q^@REFDES %C %B %E @MODEL ?AREA/@AREA/")))
+   (place Q2
+    (property 
+     (Implementation QBC856B)
+     (timestamp 0000ECD1)
+     ("Source Package" QBC856B_0)
+     ("BiasValue Power" 56.03mW)
+     (Value QBC856B)
+     ("PCB Footprint" TO236AA)
+     (PSpiceTemplate "Q^@REFDES %C %B %E @MODEL ?AREA/@AREA/"))))
+  (component POT
+   (place R6
+    (property 
+     (Implementation POT)
+     (SET 0.1)
+     (timestamp 0000EEAB)
+     ("Source Package" POT)
+     ("BiasValue Power" 15.01mW)
+     (Value 5k)
+     ("PCB Footprint" TS53YL)
+     (PSpiceTemplate "X^@REFDES %1 %T %2 POT PARAMS: SET=@SET VALUE=@VALUE"))))
+  (component "BZX84-C6V2_1"
+   (place Dz
+    (property 
+     (Implementation "BZX84-C6V2")
+     (timestamp 0000EFF9)
+     ("Source Package" "BZX84-C6V2_1")
+     ("BiasValue Power" 48.62mW)
+     (Value "BZX84-C6V2")
+     ("PCB Footprint" TO236AA)
+     (PSpiceTemplate "D^@REFDES %A %C @MODEL ?AREA/@AREA/"))))
+  (component QBC846B_0
+   (place Q6
+    (property 
+     (Implementation QBC846B)
+     (timestamp 0000EBB5)
+     ("Source Package" QBC846B_0)
+     ("BiasValue Power" 174.6mW)
+     (Value QBC846B)
+     ("PCB Footprint" TO236AA)
+     (PSpiceTemplate "Q^@REFDES %C %B %E @MODEL ?AREA/@AREA/")))
+   (place Q7
+    (property 
+     (Implementation QBC846B)
+     (timestamp 0000EC55)
+     ("Source Package" QBC846B_0)
+     ("BiasValue Power" 174.6mW)
+     (Value QBC846B)
+     ("PCB Footprint" TO236AA)
+     (PSpiceTemplate "Q^@REFDES %C %B %E @MODEL ?AREA/@AREA/")))
+   (place Q8
+    (property 
+     (Implementation QBC846B)
+     (timestamp 0000ECA5)
+     ("Source Package" QBC846B_0)
+     ("BiasValue Power" 174.6mW)
+     (Value QBC846B)
+     ("PCB Footprint" TO236AA)
+     (PSpiceTemplate "Q^@REFDES %C %B %E @MODEL ?AREA/@AREA/")))
+   (place Q3
+    (property 
+     (Implementation QBC846B)
+     (timestamp 0000ED15)
+     ("Source Package" QBC846B_0)
+     ("BiasValue Power" 8.005pW)
+     (Value QBC846B)
+     ("PCB Footprint" TO236AA)
+     (PSpiceTemplate "Q^@REFDES %C %B %E @MODEL ?AREA/@AREA/")))
+   (place Q4
+    (property 
+     (Implementation QBC846B)
+     (timestamp 0000EE51)
+     ("Source Package" QBC846B_0)
+     ("BiasValue Power" 40.80mW)
+     (Value QBC846B)
+     ("PCB Footprint" TO236AA)
+     (PSpiceTemplate "Q^@REFDES %C %B %E @MODEL ?AREA/@AREA/")))
+   (place Q5
+    (property 
+     (Implementation QBC846B)
+     (timestamp 0000EF4B)
+     ("Source Package" QBC846B_0)
+     ("BiasValue Power" 661.8uW)
+     (Value QBC846B)
+     ("PCB Footprint" TO236AA)
+     (PSpiceTemplate "Q^@REFDES %C %B %E @MODEL ?AREA/@AREA/"))))
+  (component LED_0
+   (place D4
+    (property 
+     (Implementation LED)
+     (PSpiceModelingAppType LED)
+     (IS "2.0601e-26")
+     (VR 5)
+     (BV 5)
+     (timestamp 0000EDBB)
+     ("Source Package" LED_0)
+     (IF "30E-3")
+     ("BiasValue Power" 43.47mW)
+     (PDM "114E-3")
+     (IBV "5e-6")
+     (Value 5V,LED,LED)
+     ("PCB Footprint" DIOM2012X160M)
+     (AppProp "mN=LED,fV=2.8,fC=5E-3")
+     (RS 20)))
+   (place D5
+    (property 
+     (Implementation LED)
+     (PSpiceModelingAppType LED)
+     (VR 5)
+     (IS "2.0601e-26")
+     (BV 5)
+     (timestamp 0000ED8F)
+     ("Source Package" LED_0)
+     (IF "30E-3")
+     ("BiasValue Power" 22.88mW)
+     (IBV "5e-6")
+     (PDM "114E-3")
+     (Value 5V,LED,LED)
+     ("PCB Footprint" DIOM2012X160M)
+     (AppProp "mN=LED,fV=2.8,fC=5E-3")
+     (RS 20))))
+  (component 1N4148_2
+   (place D1
+    (property 
+     (Implementation 1N4148)
+     (timestamp 0000EC0F)
+     ("Source Package" 1N4148_2)
+     ("BiasValue Power" 1.620mW)
+     (Value 1N4148)
+     ("PCB Footprint" DIOM2012X160M)
+     (PSpiceTemplate "X^@REFDES %1 %2 @MODEL")))
+   (place D2
+    (property 
+     (Implementation 1N4148)
+     (timestamp 0000EDF1)
+     ("Source Package" 1N4148_2)
+     ("BiasValue Power" 1.620mW)
+     (Value 1N4148)
+     ("PCB Footprint" DIOM2012X160M)
+     (PSpiceTemplate "X^@REFDES %1 %2 @MODEL")))))
+ (library
+  (image R
+   (property 
+    (sourcelib C:\\CADENCE\\SPB_17.2\\TOOLS\\CAPTURE\\LIBRARY\\PSPICE\\ANALOG.OLB)
+    (TC2 0)
+    (TC1 0)
+    (POWER RMAX)
+    (MAX_TEMP RTMAX)
+    (SLOPE RSMAX)
+    (VOLTAGE RVMAX)
+    (PSpiceTemplate "R^@REFDES %1 %2 ?TOLERANCE|R^@REFDES| @VALUE TC=@TC1,@TC2 ?TOLERANCE|\\n.model R^@REFDES RES R=1 DEV=@TOLERANCE% TC1=@TC1 TC2=@TC2|")
+    (DIST FLAT))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     ("BiasValue Current" 18.07mA)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N60185)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" Vout)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image QBC846B_0
+   (property 
+    (sourcelib "C:\\ALTELE\\PROIECTE FACULTATE\\PROIECTE\\STABI\\SCHEMATICS\\STABI.DSN")
+    (PSpiceTemplate "Q^@REFDES %C %B %E @MODEL ?AREA/@AREA/"))
+   (pin 999 1
+    (property 
+     (pinname B)
+     (pintype 0)
+     ("BiasValue Current" 36.05uA)
+     (Name B)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Input)
+     ("Net Name" N60461)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname E)
+     (pintype 4)
+     ("BiasValue Current" "-12.05mA")
+     (Name E)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N602030)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname C)
+     (pintype 4)
+     ("BiasValue Current" 12.01mA)
+     (Name C)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" Vin)
+     (Order 2)
+     ("Is No Connect" False))))
+  (image POT
+   (property 
+    (sourcelib C:\\CADENCE\\SPB_17.2\\TOOLS\\CAPTURE\\LIBRARY\\PSPICE\\BREAKOUT.OLB)
+    (SET 0.5)
+    (PSpiceTemplate "X^@REFDES %1 %T %2 POT PARAMS: SET=@SET VALUE=@VALUE"))
+   (pin 999 3
+    (property 
+     (pinname 2)
+     (pintype 4)
+     ("BiasValue Current" "-1.722mA")
+     (Name 2)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N61173)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     ("BiasValue Current" 1.734mA)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N61023)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname t)
+     (pintype 4)
+     ("BiasValue Current" "-12.19uA")
+     (Name t)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N61075)
+     (Order 2)
+     ("Is No Connect" False))))
+  (image "BZX84-C6V2_1"
+   (property 
+    (sourcelib "C:\\ALTELE\\PROIECTE FACULTATE\\PROIECTE\\STABI\\SCHEMATICS\\STABI.DSN")
+    (PSpiceTemplate "D^@REFDES %A %C @MODEL ?AREA/@AREA/"))
+   (pin 999 3
+    (property 
+     (pinname C)
+     (pintype 4)
+     ("BiasValue Current" 7.824mA)
+     (Name C)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N60889)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname A)
+     (pintype 4)
+     (Name A)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 2)
+     ("Is No Connect" True))))
+  (image CON2
+   (property 
+    (sourcelib C:\\CADENCE\\ORCADX_25.1\\TOOLS\\CAPTURE\\LIBRARY\\CONNECTOR.OLB))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" Vin)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image 1N4148_2
+   (property 
+    (sourcelib "C:\\ALTELE\\PROIECTE FACULTATE\\PROIECTE\\STABI\\SCHEMATICS\\STABI.DSN")
+    (PSpiceTemplate "X^@REFDES %1 %2 @MODEL"))
+   (pin 999 A
+    (property 
+     (pinname 1)
+     (pintype 1)
+     (Name 1)
+     (Number A)
+     ("Swap Id" "-1")
+     (Type Bidirectional)
+     ("Net Name" Vin)
+     (Order 0)
+     ("Is No Connect" False)
+     (FLOAT Error)))
+   (pin 999 C
+    (property 
+     (pinname 2)
+     (pintype 1)
+     (Name 2)
+     (Number C)
+     ("Swap Id" "-1")
+     (Type Bidirectional)
+     ("Net Name" N60825)
+     (Order 1)
+     ("Is No Connect" False)
+     (FLOAT Error))))
+  (image LED_0
+   (property 
+    (sourcelib "C:\\ALTELE\\PROIECTE FACULTATE\\PROIECTE\\STABI\\SCHEMATICS\\STABI.DSN")
+    (BV 5.56)
+    (IBV "5E-6")
+    (IF 50m)
+    (IS "1E-12")
+    (PDM 0.25)
+    (PSpiceModelingAppType LED)
+    (RS "1E-3"))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     ("BiasValue Current" "-13.95mA")
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" Vout)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     ("BiasValue Current" 13.95mA)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N608591)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image QBC856B_0
+   (property 
+    (sourcelib "C:\\ALTELE\\PROIECTE FACULTATE\\PROIECTE\\STABI\\SCHEMATICS\\STABI.DSN")
+    (PSpiceTemplate "Q^@REFDES %C %B %E @MODEL ?AREA/@AREA/"))
+   (pin 999 1
+    (property 
+     (pinname B)
+     (pintype 0)
+     ("BiasValue Current" "-9.666uA")
+     (Name B)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Input)
+     ("Net Name" N60671)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname E)
+     (pintype 4)
+     ("BiasValue Current" 4.290mA)
+     (Name E)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N60565)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname C)
+     (pintype 4)
+     ("BiasValue Current" "-4.280mA")
+     (Name C)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N60889)
+     (Order 2)
+     ("Is No Connect" False)))))
+ (network
+  (net GND
+    (property 
+     (nettype S)
+     ("BiasValue Current" "-41.04uA"))
+   (pins
+     R19-1 J2-2 R11-1 Q5-2
+    (property 
+     ("BiasValue Current" "-41.04uA"))
+     R5-1 R28-1 Dz-1 J1-1 R14-1 R12-1))
+  (net N60185
+    (property 
+     ("BiasValue Voltage" 15.40V)
+     ("BiasValue Current" 18.07mA))
+   (pins
+     R24-2
+    (property 
+     ("BiasValue Current" 18.07mA))
+     R23-1 R25-2
+    (property 
+     ("BiasValue Current" 18.07mA))))
+  (net N602030
+    (property 
+     ("BiasValue Current" "-12.05mA"))
+   (pins
+     Q6-2
+    (property 
+     ("BiasValue Current" "-12.05mA"))
+     R20-2
+    (property 
+     ("BiasValue Current" 12.05mA))))
+  (net N602251
+    (property 
+     ("BiasValue Current" 36.14mA))
+   (pins
+     R23-2
+    (property 
+     ("BiasValue Current" 36.14mA))
+     R22-1))
+  (net N60355
+    (property 
+     ("BiasValue Voltage" 15.45V)
+     ("BiasValue Current" "-10.07pA"))
+   (pins
+     Q3-1
+    (property 
+     ("BiasValue Current" "-10.07pA"))
+     R20-1 R21-1 R31-1 R22-2
+    (property 
+     ("BiasValue Current" 36.14mA))))
+  (net N60461
+    (property 
+     ("BiasValue Current" 36.05uA))
+   (pins
+     Q6-1
+    (property 
+     ("BiasValue Current" 36.05uA))
+     Q7-1
+    (property 
+     ("BiasValue Current" 36.05uA))))
+  (net N604730
+    (property 
+     ("BiasValue Current" "-12.05mA"))
+   (pins
+     R21-2
+    (property 
+     ("BiasValue Current" 12.05mA))
+     Q7-2
+    (property 
+     ("BiasValue Current" "-12.05mA"))))
+  (net N60539
+    (property 
+     ("BiasValue Current" 4.259mA))
+   (pins
+     Q2-2
+    (property 
+     ("BiasValue Current" 4.259mA))
+     R16-1))
+  (net N60565
+    (property 
+     ("BiasValue Voltage" 29.36V)
+     ("BiasValue Current" 4.290mA))
+   (pins
+     R15-1 Q1-2
+    (property 
+     ("BiasValue Current" 4.290mA))))
+  (net N60595
+    (property 
+     ("BiasValue Voltage" 15.46V)
+     ("BiasValue Current" "-12.05mA"))
+   (pins
+     Q8-2
+    (property 
+     ("BiasValue Current" "-12.05mA"))
+     R31-2
+    (property 
+     ("BiasValue Current" 12.05mA))))
+  (net N60665
+    (property 
+     ("BiasValue Voltage" 10.89V)
+     ("BiasValue Current" 20.46mA))
+   (pins
+     R2-2
+    (property 
+     ("BiasValue Current" 20.46mA))
+     R1-1))
+  (net N60671
+    (property 
+     ("BiasValue Voltage" 28.69V)
+     ("BiasValue Current" "-11.60uA"))
+   (pins
+     Q1-1
+    (property 
+     ("BiasValue Current" "-9.666uA"))
+     R13-2
+    (property 
+     ("BiasValue Current" 2.495mA))
+     Q2-1
+    (property 
+     ("BiasValue Current" "-11.60uA"))
+     D2-C
+    (property 
+     (FLOAT Error))))
+  (net N60707
+    (property 
+     ("BiasValue Voltage" 16.17V)
+     ("BiasValue Current" "-4.247mA"))
+   (pins
+     Q3-3
+    (property 
+     ("BiasValue Current" 11.06pA))
+     Q8-1
+    (property 
+     ("BiasValue Current" 36.05uA))
+     Q4-3
+    (property 
+     ("BiasValue Current" 4.098mA))
+     Q5-3
+    (property 
+     ("BiasValue Current" 40.93uA))
+     Q2-3
+    (property 
+     ("BiasValue Current" "-4.247mA"))))
+  (net N60755
+    (property 
+     ("BiasValue Voltage" 15.01V)
+     ("BiasValue Current" 1.734mA))
+   (pins
+     R9-1 R8-2
+    (property 
+     ("BiasValue Current" 1.734mA))))
+  (net N60825
+    (property 
+     ("BiasValue Voltage" 29.35V))
+   (pins
+     D1-C
+    (property 
+     (FLOAT Error))
+     D2-A
+    (property 
+     (FLOAT Error))))
+  (net N60845
+    (property 
+     ("BiasValue Voltage" 9.209V)
+     ("BiasValue Current" 20.46mA))
+   (pins
+     R2-1 R3-2
+    (property 
+     ("BiasValue Current" 20.46mA))))
+  (net N608591
+    (property 
+     ("BiasValue Current" 13.95mA))
+   (pins
+     R29-2
+    (property 
+     ("BiasValue Current" 13.95mA))
+     D4-1
+    (property 
+     ("BiasValue Current" 13.95mA))))
+  (net N60889
+    (property 
+     ("BiasValue Voltage" 6.214V)
+     ("BiasValue Current" "-4.110mA"))
+   (pins
+     Q4-2
+    (property 
+     ("BiasValue Current" "-4.110mA"))
+     Q1-3
+    (property 
+     ("BiasValue Current" "-4.280mA"))
+     R17-2
+    (property 
+     ("BiasValue Current" 566.5uA))
+     Dz-3
+    (property 
+     ("BiasValue Current" 7.824mA))))
+  (net N60893
+    (property 
+     ("BiasValue Voltage" 14.75V)
+     ("BiasValue Current" 1.734mA))
+   (pins
+     R8-1 R7-2
+    (property 
+     ("BiasValue Current" 1.734mA))))
+  (net N60985
+    (property 
+     ("BiasValue Voltage" 27.04V)
+     ("BiasValue Current" 7.725mA))
+   (pins
+     R26-2
+    (property 
+     ("BiasValue Current" 7.725mA))
+     D5-1
+    (property 
+     ("BiasValue Current" 7.725mA))))
+  (net N61023
+    (property 
+     ("BiasValue Voltage" 14.69V)
+     ("BiasValue Current" 1.734mA))
+   (pins
+     R6-1
+    (property 
+     ("BiasValue Current" 1.734mA))
+     R7-1))
+  (net N61029
+    (property 
+     ("BiasValue Voltage" 6.139V)
+     ("BiasValue Current" 20.46mA))
+   (pins
+     R4-2
+    (property 
+     ("BiasValue Current" 20.46mA))
+     R3-1))
+  (net N61075
+    (property 
+     ("BiasValue Voltage" 6.887V)
+     ("BiasValue Current" "-12.19uA"))
+   (pins
+     R6-2
+    (property 
+     ("BiasValue Current" "-12.19uA"))
+     Q4-1
+    (property 
+     ("BiasValue Current" 12.19uA))))
+  (net N61153
+    (property 
+     ("BiasValue Voltage" 9.204V)
+     ("BiasValue Current" 13.95mA))
+   (pins
+     R29-1 R30-2
+    (property 
+     ("BiasValue Current" 13.95mA))))
+  (net N61159
+    (property 
+     ("BiasValue Voltage" 19.31V)
+     ("BiasValue Current" 7.725mA))
+   (pins
+     R26-1 R27-2
+    (property 
+     ("BiasValue Current" 7.725mA))))
+  (net N61173
+    (property 
+     ("BiasValue Voltage" 6.026V)
+     ("BiasValue Current" "-1.722mA"))
+   (pins
+     R6-3
+    (property 
+     ("BiasValue Current" "-1.722mA"))
+     R10-2
+    (property 
+     ("BiasValue Current" 1.722mA))))
+  (net N61199
+    (property 
+     ("BiasValue Voltage" 3.070V)
+     ("BiasValue Current" 20.46mA))
+   (pins
+     R4-1 R5-2
+    (property 
+     ("BiasValue Current" 20.46mA))))
+  (net N612331
+    (property 
+     ("BiasValue Current" 13.95mA))
+   (pins
+     R30-1 R12-2
+    (property 
+     ("BiasValue Current" 13.95mA))))
+  (net N61297
+    (property 
+     ("BiasValue Voltage" 549.4mV)
+     ("BiasValue Current" 109.9nA))
+   (pins
+     Q5-1
+    (property 
+     ("BiasValue Current" 109.9nA))
+     R17-1 R18-2
+    (property 
+     ("BiasValue Current" 566.4uA))))
+  (net N61323
+    (property 
+     ("BiasValue Voltage" 11.59V)
+     ("BiasValue Current" 7.725mA))
+   (pins
+     R28-2
+    (property 
+     ("BiasValue Current" 7.725mA))
+     R27-1))
+  (net N613371
+    (property 
+     ("BiasValue Current" 2.495mA))
+   (pins
+     R13-1 R14-2
+    (property 
+     ("BiasValue Current" 2.495mA))))
+  (net N613571
+    (property 
+     ("BiasValue Current" 566.4uA))
+   (pins
+     R19-2
+    (property 
+     ("BiasValue Current" 566.4uA))
+     R18-1))
+  (net N61417
+    (property 
+     ("BiasValue Voltage" 3.444V)
+     ("BiasValue Current" 1.722mA))
+   (pins
+     R11-2
+    (property 
+     ("BiasValue Current" 1.722mA))
+     R10-1))
+  (net VIN
+    (property 
+     ("BiasValue Current" "-7.725mA"))
+   (pins
+     Q8-3
+    (property 
+     ("BiasValue Current" 12.01mA))
+     Q6-3
+    (property 
+     ("BiasValue Current" 12.01mA))
+     R15-2
+    (property 
+     ("BiasValue Current" 4.290mA))
+     D5-2
+    (property 
+     ("BiasValue Current" "-7.725mA"))
+     D1-A
+    (property 
+     (FLOAT Error))
+     Q7-3
+    (property 
+     ("BiasValue Current" 12.01mA))
+     J1-2 R16-2
+    (property 
+     ("BiasValue Current" 4.259mA))))
+  (net VOUT
+    (property 
+     ("BiasValue Current" "-13.95mA"))
+   (pins
+     J2-1 R9-2
+    (property 
+     ("BiasValue Current" 1.734mA))
+     Q3-2
+    (property 
+     ("BiasValue Current" "-988.0fA"))
+     R24-1 R25-1 D4-2
+    (property 
+     ("BiasValue Current" "-13.95mA"))
+     R1-2
+    (property 
+     ("BiasValue Current" 20.46mA)))))
+)

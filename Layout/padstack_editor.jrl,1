@@ -1,0 +1,7 @@
+\t (00:00:00) padstack_editor 17.2 S025 Windows SPB 64-bit Edition
+\t (00:00:00)     Journal start - Sun Jan 18 12:35:20 2026
+\t (00:00:00)         Host=IOANA User=ioana Pid=19348 CPUs=16
+\t (00:00:00) CmdLine= padstack_editor -mpssession ioana -file ./#Taaaaac12000.tmp -pname VIA -data C:/Users/ioana/AppData/Local/Temp/#Taaaaae12000.tmp
+\t (00:00:00) 
+\d (00:00:03) QtSignal GuidedTabsParent GuidedTabs currentChanged Drill
+\t (00:02:07)     Journal end - Sun Jan 18 12:37:26 2026

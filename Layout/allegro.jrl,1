@@ -1,0 +1,101 @@
+\t (00:00:15) allegro 17.2 S025 Windows SPB 64-bit Edition
+\t (00:00:15)     Journal start - Sun Jan 18 12:35:04 2026
+\t (00:00:15)         Host=IOANA User=ioana Pid=12000 CPUs=16
+\t (00:00:15) CmdLine= C:\Cadence\SPB_17.2\tools\bin\allegro.exe
+\t (00:00:15) 
+\d (00:00:15) Design opened: C:/P1_2025_432D_Ionita-Mitran_Ioana_SERS_N15_OrCAD/Layout/stabi.brd
+\i (00:00:15) generaledit 
+\i (00:00:19) zoom in 1 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom in 17.1634 18.5994
+\i (00:00:19) trapsize 1938
+\i (00:00:19) zoom in 1 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom in 17.1634 18.5994
+\i (00:00:19) trapsize 969
+\i (00:00:19) zoom in 1 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom in 17.1634 18.5994
+\i (00:00:19) trapsize 485
+\i (00:00:19) zoom in 1 
+\i (00:00:19) setwindow pcb
+\i (00:00:19) zoom in 17.1634 18.5995
+\i (00:00:19) trapsize 242
+\i (00:00:19) zoom out 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom out 17.1634 18.5995
+\i (00:00:20) trapsize 485
+\i (00:00:20) zoom out 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom out 17.1634 18.5995
+\i (00:00:20) trapsize 969
+\i (00:00:20) zoom out 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom out 17.1635 18.5994
+\i (00:00:20) trapsize 1938
+\i (00:00:20) zoom out 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom out 17.1634 18.5995
+\i (00:00:20) trapsize 3876
+\i (00:00:20) zoom in 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom in 17.1634 18.5995
+\i (00:00:20) trapsize 1938
+\i (00:00:20) zoom in 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom in 17.1634 18.5995
+\i (00:00:20) trapsize 969
+\i (00:00:20) zoom in 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom in 17.1634 18.5995
+\i (00:00:20) trapsize 485
+\i (00:00:20) zoom in 1 
+\i (00:00:20) setwindow pcb
+\i (00:00:20) zoom in 17.1634 18.5996
+\i (00:00:20) trapsize 242
+\i (00:00:26) padeditdb 
+\i (00:00:27) pick grid 20.4293 16.8552
+\t (00:00:27) last pick:  20.4300 16.8600
+\i (00:00:27) prepopup 20.4293 16.8552
+\i (00:00:29) padeditcur 
+\i (00:02:39) ncdrill legend 
+   (00:02:40) Loading mfg.cxt 
+\i (00:03:06) setwindow form.nc_drilllegend
+\i (00:03:06) FORM nc_drilllegend cancel  
+\i (00:03:06) setwindow pcb
+\i (00:03:06) generaledit 
+\i (00:03:06) zoom out 1 
+\i (00:03:06) setwindow pcb
+\i (00:03:06) zoom out 19.7461 16.5887
+\i (00:03:06) trapsize 485
+\i (00:03:07) zoom out 1 
+\i (00:03:07) setwindow pcb
+\i (00:03:07) zoom out 19.7460 16.5887
+\i (00:03:07) trapsize 969
+\i (00:03:07) zoom out 1 
+\i (00:03:07) setwindow pcb
+\i (00:03:07) zoom out 19.7460 16.5888
+\i (00:03:07) trapsize 1938
+\i (00:03:07) zoom out 1 
+\i (00:03:07) setwindow pcb
+\i (00:03:07) zoom out 19.7460 16.5887
+\i (00:03:07) trapsize 3876
+\i (00:03:07) zoom out 1 
+\i (00:03:07) setwindow pcb
+\i (00:03:07) zoom out 19.7460 16.5888
+\i (00:03:07) trapsize 7753
+\i (00:03:09) zoom in 1 
+\i (00:03:09) setwindow pcb
+\i (00:03:09) zoom in 102.5321 -39.6471
+\i (00:03:09) trapsize 3876
+\i (00:03:09) zoom in 1 
+\i (00:03:09) setwindow pcb
+\i (00:03:09) zoom in 102.5322 -39.6470
+\i (00:03:09) trapsize 1938
+\i (00:03:09) zoom out 1 
+\i (00:03:09) setwindow pcb
+\i (00:03:09) zoom out 102.5322 -39.6470
+\i (00:03:09) trapsize 3876
+\i (00:03:24) xsection_chart 
+\i (00:07:36) exit 
+\t (00:07:36)     Journal end - Sun Jan 18 12:42:26 2026

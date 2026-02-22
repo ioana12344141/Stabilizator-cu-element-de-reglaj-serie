@@ -1,0 +1,87 @@
+Date and Time : 11/30/25 17:08:31
+
+--------------------------------------------------
+Checking Schematic: SCHEMATIC1
+--------------------------------------------------
+Checking Electrical Rules 
+
+Checking For Single Node Nets
+
+Checking For Unconnected Bus Nets
+
+Reporting Net Names
+    N60893
+    N61199
+    N61159
+    N61153
+    GND
+    N60595
+    N60889
+    N602251
+    N61297
+    N61417
+    N61173
+    N612331
+    N60825
+    N61323
+    N61029
+    N60185
+    N613371
+    N60355
+    N613571
+    N61023
+    N60665
+    VOUT
+    N602030
+    N60745
+    N60845
+    N60671
+    N60539
+    N60985
+    N60755
+    N608591
+    VIN
+    N604730
+    N60565
+    N61075
+
+Checking Physical Rules 
+
+
+Checking Pins and Pin Connections
+
+--------------------------------------------------
+Checking Schematic: SCHEMATIC1
+--------------------------------------------------
+
+INFO(ORCAP-2242): Checking Incorrect Pin Group Assignment
+
+Report for Invalid References
+ERROR(ORCAP-1616): Reference is invalid for this part Dz 
+                    SCHEMATIC1, PAGE1  (3.34, 3.75) 
+
+Report for Duplicate References
+
+INFO(ORCAP-2209): Checking Visible Unconnected Power Pins
+
+--------------------------------------------------
+Checking Entire Design: STABI 
+--------------------------------------------------
+
+Checking Power Pin Visibility  
+
+Checking Normal Convert View Sync  
+INFO(ORCAP-36105): Checking Missing Pin Numbers  
+
+Checking Device with Zero pins  
+INFO(ORCAP-36101): Checking Missing PCB Footprint Property  
+
+Checking Name Property for Hierarchical Instances  
+
+INFO(ORCAP-2211): Check High Speed Properties Syntax
+
+INFO(ORCAP-2212): Check Power Ground Mismatch
+
+Reporting Unused Refdes in multiple part packages
+Part	                       Quantity	                       Reference
+-----------------------------------------------------------------------------------------

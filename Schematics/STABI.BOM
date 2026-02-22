@@ -1,0 +1,33 @@
+  Revised: Saturday, December 13, 2025
+          Revision: 
+
+
+
+
+
+
+
+Bill Of Materials       December 13,2025      22:11:20	Page1
+
+Item	Quantity	Reference	Part
+______________________________________________
+
+1	1	Dz	BZX84-C6V2
+2	2	D1,D2	1N4148
+3	2	D3,D4	5V,LED,LED
+4	2	J1,J2	CON2
+5	2	Q1,Q2	QBC856B
+6	6	Q3,Q4,Q5,Q6,Q7,Q8	QBC846B
+7	3	R1,R9,R29	220
+8	1	R2	82
+9	7	R3,R4,R5,R8,R15,R16,R19	150
+10	1	R6	5k
+11	1	R7	51
+12	3	R10,R13,R28	1.5k
+13	1	R11	2k
+14	2	R12,R30	330
+15	2	R14,R17	10k
+16	1	R18	820
+17	4	R20,R21,R22,R31	1
+18	3	R23,R24,R25	0.47
+19	2	R26,R27	1k
